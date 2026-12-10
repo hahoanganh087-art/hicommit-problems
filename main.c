@@ -1,7 +1,6 @@
 #include <stdio.h>
 
 int main() { long long tiendien,sodien;
-            printf("nhap so dien:");
             scanf("%lld",sodien);
             if (sodien < 0){
               printf("so dien khong hop le");
