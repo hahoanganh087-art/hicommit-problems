@@ -4,7 +4,7 @@ int main() { long long tiendien,sodien;
             printf("nhap so dien:");
             scanf("%lld",sodien);
             if (sodien < 0){
-              printf("so dien khong ho le;
+              printf("so dien khong ho le);
                     
             }else if (sodien <= 50){
               tiendien = sodien * 1500 ;
