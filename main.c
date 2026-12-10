@@ -8,6 +8,6 @@ int main() { double d , tien = 0 ;
               tien = 15000 + ( d - 1 ) * 13000 ;
             } else {
               tien = 15000 + 4 * 13000 + ( d - 5 ) * 11000 ;
-            }  printf ("%d",tien);
+            }  printf ("%d , (int) tien);
   return 0;
 }
