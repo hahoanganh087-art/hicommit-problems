@@ -6,7 +6,7 @@ int main() { double d , tien = 0 ;
               tien = d * 15000 ;
             } else if ( d <= 5){
               tien = 15000 + ( d - 1 ) * 13000 ;
-            } else if (d > 5) {
+            } else {
               tien = 15000 + 4 * 13000 + ( d - 5 ) * 11000 ;
             }  printf ("%lf",tien);
   return 0;
