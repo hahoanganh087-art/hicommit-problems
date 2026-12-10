@@ -13,7 +13,7 @@ int main() {
               } else {
                 tiendien = 50 * 1500 + 50 * 2000 + (sodien - 100) * 3000;
               } if ( sodien >=0 ) {
-                  printf(%lld",tiendien);
+                  printf("%lld",tiendien);
              }
   return 0;
 }
