@@ -3,7 +3,7 @@
 int main() { int k;
           long long Tien = 0 
             scanf("%d",&k);
-            if (k <=50{
+            if (k <=50){
               Tien = k * 1678 ;
             } else if ( k <= 100){
               Tien = 50 * 1678 + (k - 50) * 1734 ;
@@ -18,8 +18,6 @@ int main() { int k;
             }
 
                 printf ("%lld",Tien ) ;
-            
-          }
              
   return 0;
 }
