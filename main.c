@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() { int k;
-          long long Tien = 0 
+          long long Tien = 0 ;
             scanf("%d",&k);
             if (k <=50){
               Tien = k * 1678 ;
