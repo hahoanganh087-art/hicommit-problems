@@ -1,11 +1,9 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
-int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+int main() { int d,m,y;
+            scanf("%d %d %d",&d,&y,&m);
+            if ( d < 1 || m < 12 ||  y  < 1 ) {
+              printf("INVALID");
+            }
+  return 0;
 }
