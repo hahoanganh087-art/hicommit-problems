@@ -7,6 +7,6 @@ int main() { int n,x, d=0, a=0,k=0;
               if ( x > 0 ) d++;
               else if ( x < 0 ) a++;
               else k++;
-            } printf (" %d %d %d ",d, a,k);
+            } printf ("%d %d %d",d, a,k);
   return 0;
 }
