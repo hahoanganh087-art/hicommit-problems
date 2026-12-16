@@ -8,6 +8,6 @@ int main() { int n,d=0;
             } for ( d = 0; n >= 0; d++) {
               n = n/10;
               
-            } printf("%d"d);
+            } printf("%d",d);
   return 0;
 }
