@@ -6,9 +6,9 @@ int main() { int d,m,y;
               printf("INVALID");
             }
   return 0;
-            } if ( y%400 && y%4 || y%100 = !0) nn=1;
+            } if ( y%400 || y%4 && y%100 = !0) nn=1;
             else nn=0;
-            if (nn==2  %% nn==1  ) {
+            if (nn==2  && nn==1  ) {
               if (d>29) { printf("INVALID");
                          return 0;
               }
