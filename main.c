@@ -11,7 +11,7 @@ int main() { int i,n,d=0;
             if (d==2) { 
               printf("YES");
             } else {
-              printf("NO")
+              printf("NO");
             }
   return 0;
 }
