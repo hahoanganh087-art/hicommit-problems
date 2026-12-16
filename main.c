@@ -1,10 +1,10 @@
 #include <stdio.h>
 
-int main() { int t,n,s;
+int main() { int t,n,s=0;
             scanf("%d",&n);
           do {
               t = n%10;
-               s += t;
+              s += t;
               n = n/10;
             } while ( n > 0);
               printf("%d",s);
