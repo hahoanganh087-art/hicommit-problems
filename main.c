@@ -2,11 +2,12 @@
 
 int main() { int t,n,s;
             scanf("%d",&n);
-            for ( s = 0 ; n > 0 ){
+          do {
               t = n%10;
                s += t;
               n = n/10;
-            } printf("%d",s);
+            } while ( n > 0);
+              printf("%d",s);
             
-  return 0;
+            return 0;
 }
