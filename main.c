@@ -1,4 +1,4 @@
-#include <stdoi.h>
+#include <stdio.h>
   int main ()
 { int i=1,S=0,n;
  scanf("%d",&n);
