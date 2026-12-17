@@ -4,8 +4,6 @@
 int main() {
     int d, m, y;
     int soNgay;
-
-    printf("Nhap ngay, thang, nam: ");
     scanf("%d%d%d", &d, &m, &y);
     if (m < 1 || m > 12) {
         printf("INVALID");
